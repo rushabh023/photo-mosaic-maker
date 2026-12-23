@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded tile photos and generated output (large, re-created on use)
+random_photos/
+samples/
+*_mosaic.jpg
+*_mosaic.png
+
+# OS
+.DS_Store
+Thumbs.db
